@@ -1,0 +1,55 @@
+.Block{
+    color: blue;
+    display: inline;
+}
+
+code{
+    visibility: none;
+}
+
+.overflow{
+    color: red ;
+    border: black solid 4px;
+    width: 300px;
+    height: 150px;
+    overflow: auto;
+}
+
+.container{
+    background-color: red;
+    margin: 10px;
+    padding: 10px;
+    /*This Flex properties */
+    display: flex;
+    /* flex-direction: row;
+    flex-wrap: wrap; */
+    flex-flow: column wrap;
+    height: 200px;
+    width: 600px;
+    /* ----------------------------------- */
+    /* justify-content for  main access 
+        for example row : x-access
+                    column: y-access  */
+     /* ------------------------------------ */
+     /* align-items for cross access
+        for example row : y-access
+                    column : x-access */
+    /* -------------------------------------- */
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.child1{
+    background-color: blue;
+}
+
+.child2{
+    background-color: green;
+}
+
+.child3{
+    background-color: yellow;
+}
+.child4{
+    background-color: blueviolet;
+}
